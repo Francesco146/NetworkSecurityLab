@@ -1,19 +1,21 @@
 services:
   plc:
-    build:
-      context: ../../lesson-04/lab/plc-sim
+    build: ./plc-sim
     container_name: l5-plc
+    environment:
+      - PLC_ID=L5PLC
+      - PROGRAM=boiler
+      - MODBUS_LOG=/logs/modbus.log
     ports:
       - "5022:502"
+    volumes:
+      - ./logs:/logs
     networks:
       - ics
 
   hmi:
-    build:
-      context: ../../lesson-04/lab/hmi
+    build: ./hmi
     container_name: l5-hmi
-    ports:
-      - "8082:8081"
     depends_on:
       - plc
     networks:
@@ -25,11 +27,9 @@ services:
       dockerfile: lab/attacker/Dockerfile
     container_name: l5-attacker
     command: sleep infinity
-    # ARP spoofing e iptables hanno bisogno di questi permessi
     cap_add:
       - NET_ADMIN
       - NET_RAW
-    # i template sono montati: modifichi sul PC, esegui nel container
     volumes:
       - ../templates:/app
     depends_on:
