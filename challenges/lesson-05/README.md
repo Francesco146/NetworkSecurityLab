@@ -74,31 +74,55 @@ Criterio: la console si ferma e poi riparte.
 
 Obiettivo: la console legge un valore falso, mentre il PLC dice il vero.
 
-Serve un passaggio in più rispetto all'esercizio 1: l'ARP manda il traffico
-al tuo MAC, ma va anche **reindirizzato** al proxy (regola `iptables`).
+Serve un passaggio in più rispetto all'esercizio 1, ed è quello che di solito
+non si capisce. L'ARP fa arrivare i pacchetti al tuo MAC, ma il kernel del
+container li inoltra al PLC: la console continua a leggere i valori veri e
+sembra che l'attacco non abbia fatto niente. Per intercettare davvero, i
+pacchetti destinati a `plc:502` vanno **consegnati al proxy** invece che
+inoltrati, con una regola di **DNAT** che ne riscrive la destinazione in
+`tuo-IP:15020`.
 
-1. completate `templates/modbus_proxy.py`: accetta, collegati al PLC,
-   inoltra, cambia i due byte del registro;
-2. nel container `l5-attacker` reindirizzate la 502 del PLC al proxy:
+Due dettagli, visto che la regola scritta a mano è lunga e si sbaglia: deve
+stare in `PREROUTING` (scatta prima che il kernel decida dove mandare il
+pacchetto) e deve puntare all'**IP del container**, non a `127.0.0.1` —
+un pacchetto che arriva dall'interfaccia con destinazione loopback viene
+scartato come "marte".
+
+L'ordine conta: prima il proxy, poi il DNAT, poi l'ARP. Tutto dentro
+`l5-attacker`.
+
+1. completate `templates/modbus_proxy.py`: accetta, collegati al PLC, inoltra,
+   cambia i due byte del registro;
+2. avviate il proxy sulla 15020 — la stessa porta che c'è nella regola:
 
 ```bash
-PLC_IP=$(getent hosts plc | awk '{print $1}')
-MY_IP=$(ip -4 addr show eth0 | awk '/inet /{print $2}' | cut -d/ -f1)
-iptables -t nat -A PREROUTING -d "$PLC_IP" -p tcp --dport 502 \
-    -j DNAT --to-destination "$MY_IP:15020"
+python3 /app/modbus_proxy.py --listen 0.0.0.0:15020 \
+    --target plc:502 --register 1 --value 45 --full 100
 ```
 
-3. avviate il proxy: `python3 /app/modbus_proxy.py --target plc:502 --register 1 --value 45 --full 100`;
-4. avviate l'ARP spoofing dell'esercizio 1: da qui la console passa dal proxy;
-5. confrontate il valore vero letto direttamente dal PLC:
+3. reindirizzate la 502 del PLC al proxy con lo script (i conti li fa lui):
 
 ```bash
-python3 -c "from easymodbus.modbusClient import ModbusClient as C; c=C('plc',502); c.connect(); print(c.read_inputregisters(0,6)); c.close()"
+sh /app/dnat.sh up
+```
+
+4. avviate l'ARP spoofing dell'esercizio 1: da qui la console passa dal proxy;
+5. confrontate con il valore vero, letto direttamente dal PLC:
+
+```bash
+python3 /app/lettura.py
+```
+
+Due controlli, perché se qualcosa non è in piedi non te ne accorgi:
+
+```bash
+iptables -t nat -L PREROUTING -n     # deve comparire il DNAT verso <IP>:15020
+ss -ltn | grep 15020                 # il proxy deve essere in ascolto
 ```
 
 Criterio: la console mostra un livello diverso da quello reale, e il log del
-proxy stampa la riscrittura. Per tornare indietro: `iptables -t nat -F
-PREROUTING`, fermate ARP e proxy.
+proxy stampa la riscrittura. Per tornare indietro, nell'ordine inverso:
+`sh /app/dnat.sh down`, poi fermate ARP e proxy.
 
 ## Esercizio 3 — Martellare: vincere il ripristino
 
