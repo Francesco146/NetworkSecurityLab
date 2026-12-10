@@ -1,0 +1,6 @@
+# Parametri applicati all'avvio del SITL (prima che il drone sia armabile).
+# Senza FRAME_CLASS/FRAME_TYPE ArduPilot rifiuta l'armamento con
+# "PreArm: Motors: Check frame class and type".
+FRAME_CLASS 1
+FRAME_TYPE 1
+ARMING_CHECK 0

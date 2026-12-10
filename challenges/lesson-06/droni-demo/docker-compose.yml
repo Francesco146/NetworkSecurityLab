@@ -1,0 +1,27 @@
+services:
+  drone:
+    build: ./drone
+    platform: linux/amd64
+    container_name: droni-demo-drone
+    environment:
+      SPEEDUP: "1"
+    # Solo su questo PC: non esporre la demo sulla rete.
+    ports:
+      - "127.0.0.1:5761:5760"
+    restart: unless-stopped
+
+  portal:
+    build: ./portal
+    container_name: droni-demo-portal
+    environment:
+      DRONE_HOST: drone
+      MAVLINK_PORT: "5760"
+    ports:
+      - "127.0.0.1:8091:8080"
+    depends_on:
+      - drone
+    restart: unless-stopped
+
+networks:
+  default:
+    name: droni-demo
