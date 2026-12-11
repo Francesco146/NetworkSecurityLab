@@ -1,0 +1,2946 @@
+{
+ "versione_schema": 1,
+ "progetto": "riapertura",
+ "episodi": {
+  "E0100": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 7.78
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 6.99
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.19
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.39
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.59
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.8
+    }
+   ]
+  },
+  "E0252": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.01
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.01
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.01
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.01
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.0
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0259": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.6
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.5
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.4
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.3
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.2
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.1
+    }
+   ]
+  },
+  "E0351": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.2
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.34
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.47
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.6
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.73
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.87
+    }
+   ]
+  },
+  "E0108": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.42
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.69
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 5.95
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.21
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.47
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.74
+    }
+   ]
+  },
+  "E0168": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.88
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 7.07
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.26
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.44
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.63
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.81
+    }
+   ]
+  },
+  "E0090": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 9.23
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 8.19
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.15
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.11
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.08
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.04
+    }
+   ]
+  },
+  "E0268": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 9.71
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.59
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.47
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.35
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.24
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.12
+    }
+   ]
+  },
+  "E0016": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.4
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.33
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.27
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.2
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.13
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.07
+    }
+   ]
+  },
+  "E0326": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 10.37
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 9.14
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.91
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.69
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.46
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.23
+    }
+   ]
+  },
+  "E0175": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 9.02
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.01
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.01
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.01
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.01
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0069": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.53
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.27
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 8.02
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.76
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.51
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.25
+    }
+   ]
+  },
+  "E0280": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.64
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.87
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.1
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.32
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.55
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.77
+    }
+   ]
+  },
+  "E0319": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.44
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.7
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 5.96
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.22
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.48
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.74
+    }
+   ]
+  },
+  "E0032": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 10.46
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 9.22
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.98
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.73
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.49
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.24
+    }
+   ]
+  },
+  "E0296": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.94
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.11
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.29
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.47
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.65
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.82
+    }
+   ]
+  },
+  "E0327": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.94
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.78
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.63
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.47
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.31
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.16
+    }
+   ]
+  },
+  "E0143": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 8.67
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.72
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.78
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.83
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.89
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.94
+    }
+   ]
+  },
+  "E0189": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 9.47
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.39
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.31
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.23
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.16
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.08
+    }
+   ]
+  },
+  "E0275": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 8.21
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 7.34
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.48
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 5.61
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 4.74
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 3.87
+    }
+   ]
+  },
+  "E0202": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 8.33
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 7.44
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.55
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.66
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.78
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.89
+    }
+   ]
+  },
+  "E0084": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 10.09
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.91
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.72
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.54
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.36
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.18
+    }
+   ]
+  },
+  "E0314": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.39
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.66
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 5.93
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.2
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.46
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.73
+    }
+   ]
+  },
+  "E0276": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 9.81
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 8.68
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.54
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.41
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.27
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.14
+    }
+   ]
+  },
+  "E0222": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.13
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.94
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.76
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.57
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.38
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.19
+    }
+   ]
+  },
+  "E0043": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 9.58
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.48
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.39
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.29
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.19
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.1
+    }
+   ]
+  },
+  "E0009": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.47
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.73
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 5.98
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.24
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.49
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.75
+    }
+   ]
+  },
+  "E0024": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 8.98
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 7.98
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.99
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.99
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.99
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0130": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.73
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.61
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.48
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.36
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.24
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.12
+    }
+   ]
+  },
+  "E0385": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.49
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.74
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 5.99
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.25
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.5
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.75
+    }
+   ]
+  },
+  "E0120": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 8.97
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.98
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.98
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.99
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.99
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0308": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.7
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.75
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.8
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.85
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.9
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.95
+    }
+   ]
+  },
+  "E0036": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.13
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.11
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.09
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.06
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.04
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.02
+    }
+   ]
+  },
+  "E0208": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.36
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.64
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 5.91
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.18
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.45
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.73
+    }
+   ]
+  },
+  "E0029": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.32
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.6
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 5.88
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.16
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.44
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.72
+    }
+   ]
+  },
+  "E0287": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.52
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.44
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.35
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.26
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.17
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.09
+    }
+   ]
+  },
+  "E0396": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 8.99
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.99
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.99
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.99
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.0
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0165": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.06
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.05
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.04
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.03
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.02
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.01
+    }
+   ]
+  },
+  "E0098": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.92
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.77
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.61
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.46
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.31
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.15
+    }
+   ]
+  },
+  "E0374": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.79
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.99
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.19
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.39
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.6
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.8
+    }
+   ]
+  },
+  "E0369": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 9.54
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.45
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.36
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.27
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.18
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.09
+    }
+   ]
+  },
+  "E0062": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 8.0
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 7.17
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.34
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.67
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.83
+    }
+   ]
+  },
+  "E0035": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.86
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.05
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.24
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.43
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.62
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.81
+    }
+   ]
+  },
+  "E0218": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.25
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.04
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.83
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.63
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.42
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.21
+    }
+   ]
+  },
+  "E0005": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 8.35
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.46
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.57
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.68
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.78
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.89
+    }
+   ]
+  },
+  "E0401": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.44
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.7
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 5.96
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.22
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.48
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.74
+    }
+   ]
+  },
+  "E0031": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.51
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.26
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 8.0
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.75
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.25
+    }
+   ]
+  },
+  "E0004": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 10.5
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 9.25
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.0
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.75
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.25
+    }
+   ]
+  },
+  "E0345": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.75
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.63
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.5
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.38
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.25
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.13
+    }
+   ]
+  },
+  "E0045": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.44
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.37
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.3
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.22
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.15
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.07
+    }
+   ]
+  },
+  "E0227": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.49
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.24
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 8.0
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.75
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.25
+    }
+   ]
+  },
+  "E0092": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 8.62
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.68
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.75
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.81
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.87
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.94
+    }
+   ]
+  },
+  "E0378": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.0
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.83
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.66
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.5
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.33
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.17
+    }
+   ]
+  },
+  "E0010": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.59
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.49
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.39
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.3
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.2
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.1
+    }
+   ]
+  },
+  "E0390": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 8.82
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.85
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.88
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.91
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.94
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.97
+    }
+   ]
+  },
+  "E0395": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.71
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.93
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.14
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.36
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.57
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.79
+    }
+   ]
+  },
+  "E0134": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.73
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.61
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.49
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.36
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.24
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.12
+    }
+   ]
+  },
+  "E0315": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 8.41
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 7.51
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.61
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 5.71
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 4.8
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 3.9
+    }
+   ]
+  },
+  "E0298": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 10.36
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 9.13
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.91
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.68
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.45
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.23
+    }
+   ]
+  },
+  "E0173": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 8.97
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.98
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.98
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.99
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.99
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.0
+    }
+   ]
+  },
+  "E0021": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 9.34
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.28
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.23
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.17
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.11
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.06
+    }
+   ]
+  },
+  "E0192": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 9.76
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.63
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.51
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.38
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.25
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.13
+    }
+   ]
+  },
+  "E0123": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 10.07
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.89
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.71
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.53
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.36
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.18
+    }
+   ]
+  },
+  "E0302": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.26
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.05
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.84
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.63
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.42
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.21
+    }
+   ]
+  },
+  "E0399": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.75
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.96
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.17
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.38
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.58
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.79
+    }
+   ]
+  },
+  "E0076": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 10.6
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 9.33
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 8.07
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.8
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.53
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.27
+    }
+   ]
+  },
+  "E0411": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 10.0
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 8.84
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.67
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.5
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.33
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.17
+    }
+   ]
+  },
+  "E0372": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 9.96
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.8
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.64
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.48
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.32
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.16
+    }
+   ]
+  },
+  "E0240": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 10.12
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.93
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.75
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.56
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.37
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.19
+    }
+   ]
+  },
+  "E0025": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.01
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.17
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.34
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.67
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.83
+    }
+   ]
+  },
+  "E0274": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.12
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.94
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.75
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.56
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.37
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.19
+    }
+   ]
+  },
+  "E0190": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 7.94
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.12
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.29
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.47
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.65
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.82
+    }
+   ]
+  },
+  "E0203": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.38
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.65
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 5.92
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.19
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.46
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.73
+    }
+   ]
+  },
+  "E0051": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 10.36
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 9.13
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.9
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.68
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.45
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.23
+    }
+   ]
+  },
+  "E0046": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 10.57
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 9.31
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 8.05
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.79
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.52
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.26
+    }
+   ]
+  },
+  "E0333": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.51
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.26
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 8.01
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.75
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.5
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.25
+    }
+   ]
+  },
+  "E0323": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.58
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.32
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 8.05
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.79
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.53
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.26
+    }
+   ]
+  },
+  "E0281": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.71
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.42
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 8.14
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.85
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.57
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.28
+    }
+   ]
+  },
+  "E0050": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.61
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.34
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 8.07
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.81
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.54
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.27
+    }
+   ]
+  },
+  "E0011": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.47
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.22
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.98
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.73
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.49
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.24
+    }
+   ]
+  },
+  "E0277": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 9.12
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.1
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.08
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.06
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.04
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.02
+    }
+   ]
+  },
+  "E0329": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 9.13
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 8.11
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 7.09
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.06
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 5.04
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 4.02
+    }
+   ]
+  },
+  "E0404": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.52
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.43
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.34
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.26
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.17
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.09
+    }
+   ]
+  },
+  "E0133": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.7
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 9.42
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 8.13
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.85
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.57
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.28
+    }
+   ]
+  },
+  "E0114": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.02
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.18
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.35
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.51
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.67
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.84
+    }
+   ]
+  },
+  "E0412": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.91
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.09
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.27
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.45
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.64
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.82
+    }
+   ]
+  },
+  "E0212": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 8.26
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.38
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.5
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.63
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.75
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.88
+    }
+   ]
+  },
+  "E0166": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 7.66
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 6.88
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.11
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 5.33
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 4.55
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 3.78
+    }
+   ]
+  },
+  "E0310": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 35285,
+     "valore_c": 9.78
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 8.65
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.52
+    },
+    {
+     "t_ms": 138142,
+     "valore_c": 6.39
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.26
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 4.13
+    }
+   ]
+  },
+  "E0386": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 10.45
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 9.21
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.97
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.73
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.48
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.24
+    }
+   ]
+  },
+  "E0152": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.27
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 9.06
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.85
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.64
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.42
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.21
+    }
+   ]
+  },
+  "E0365": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.94
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.95
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.96
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.97
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.98
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.99
+    }
+   ]
+  },
+  "E0074": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 8.13
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 7.27
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.42
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.56
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.71
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.85
+    }
+   ]
+  },
+  "E0232": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 9.14
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.12
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.1
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.07
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.05
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.02
+    }
+   ]
+  },
+  "E0226": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.87
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.06
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.24
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.43
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.62
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.81
+    }
+   ]
+  },
+  "E0119": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.72
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.93
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.14
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.36
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.57
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.79
+    }
+   ]
+  },
+  "E0377": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 26714,
+     "valore_c": 7.7
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 6.92
+    },
+    {
+     "t_ms": 78142,
+     "valore_c": 6.14
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 5.35
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 4.57
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 3.78
+    }
+   ]
+  },
+  "E0126": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 10.04
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.86
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.69
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.52
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.35
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.17
+    }
+   ]
+  },
+  "E0124": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 8.31
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.43
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.54
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.66
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.77
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.89
+    }
+   ]
+  },
+  "E0157": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 7.44
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 6.7
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 5.96
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.22
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.48
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.74
+    }
+   ]
+  },
+  "E0019": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 10.12
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 8.93
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 7.75
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 6.56
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 5.37
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 4.19
+    }
+   ]
+  },
+  "E0020": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 18142,
+     "valore_c": 9.41
+    },
+    {
+     "t_ms": 35285,
+     "valore_c": 8.34
+    },
+    {
+     "t_ms": 52428,
+     "valore_c": 7.27
+    },
+    {
+     "t_ms": 69571,
+     "valore_c": 6.2
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 5.14
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 4.07
+    }
+   ]
+  },
+  "E0309": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 52428,
+     "valore_c": 8.65
+    },
+    {
+     "t_ms": 103857,
+     "valore_c": 7.71
+    },
+    {
+     "t_ms": 155285,
+     "valore_c": 6.77
+    },
+    {
+     "t_ms": 206714,
+     "valore_c": 5.83
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.88
+    },
+    {
+     "t_ms": 309571,
+     "valore_c": 3.94
+    }
+   ]
+  },
+  "E0094": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 7.61
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 6.84
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 6.07
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 5.3
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 4.54
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 3.77
+    }
+   ]
+  },
+  "E0354": {
+   "prodotto_riferimento": [
+    {
+     "t_ms": 43857,
+     "valore_c": 10.07
+    },
+    {
+     "t_ms": 86714,
+     "valore_c": 8.9
+    },
+    {
+     "t_ms": 129571,
+     "valore_c": 7.72
+    },
+    {
+     "t_ms": 172428,
+     "valore_c": 6.54
+    },
+    {
+     "t_ms": 215285,
+     "valore_c": 5.36
+    },
+    {
+     "t_ms": 258142,
+     "valore_c": 4.18
+    }
+   ]
+  }
+ }
+}

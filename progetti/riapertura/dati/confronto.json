@@ -1,0 +1,9574 @@
+{
+ "versione_schema": 1,
+ "progetto": "riapertura",
+ "parametri": {
+  "timer_ms": 180000,
+  "eta_massima_lettura_ms": 60000,
+  "soglia_aria_c": 4.0,
+  "soglia_prodotto_c": 8.0,
+  "eta_massima_riferimento_ms": 120000
+ },
+ "episodi": [
+  {
+   "id": "E0100",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 76000,
+     "ordine": 1,
+     "acquisito_ms": 61000,
+     "valore_c": 7.0
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 2,
+     "acquisito_ms": 111000,
+     "valore_c": 4.35
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 226000,
+     "ordine": 3,
+     "acquisito_ms": 226000,
+     "valore_c": 1.55
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0252",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -75667,
+     "valore_c": 8.84
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": 12666,
+     "valore_c": 7.67
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 1000,
+     "valore_c": 6.44
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": 39333,
+     "valore_c": 5.33
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 52666,
+     "valore_c": 4.63
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": 81000,
+     "valore_c": 3.26
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 54333,
+     "valore_c": 2.74
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 92666,
+     "valore_c": 1.63
+    }
+   ]
+  },
+  {
+   "id": "E0259",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 21000,
+     "ordine": 1,
+     "acquisito_ms": 16000,
+     "valore_c": 6.73
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 2,
+     "acquisito_ms": 26000,
+     "valore_c": 5.76
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 3,
+     "acquisito_ms": 46000,
+     "valore_c": 4.44
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 4,
+     "acquisito_ms": 66000,
+     "valore_c": 2.65
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 5,
+     "acquisito_ms": 61000,
+     "valore_c": 1.49
+    }
+   ]
+  },
+  {
+   "id": "E0351",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": -39000,
+     "valore_c": 6.87
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 11000,
+     "valore_c": 5.54
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 111000,
+     "valore_c": 4.37
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 111000,
+     "valore_c": 3.02
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 246000,
+     "valore_c": 1.51
+    }
+   ]
+  },
+  {
+   "id": "E0108",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 6.3
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 86000,
+     "valore_c": 3.84
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 131000,
+     "valore_c": 1.54
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 7,
+     "valore_c": 7.12
+    }
+   ]
+  },
+  {
+   "id": "E0168",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 6.17
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 46000,
+     "valore_c": 3.89
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 86000,
+     "valore_c": 1.36
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 8.0
+    }
+   ]
+  },
+  {
+   "id": "E0090",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 21000,
+     "ordine": 1,
+     "acquisito_ms": 6000,
+     "valore_c": 9.84
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 2,
+     "acquisito_ms": 36000,
+     "valore_c": 8.68
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 3,
+     "acquisito_ms": 61000,
+     "valore_c": 7.53
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 4,
+     "acquisito_ms": 81000,
+     "valore_c": 6.26
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 5,
+     "acquisito_ms": 101000,
+     "valore_c": 5.06
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 6,
+     "acquisito_ms": 81000,
+     "valore_c": 3.64
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 141000,
+     "ordine": 7,
+     "acquisito_ms": 101000,
+     "valore_c": 2.41
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 8,
+     "acquisito_ms": 156000,
+     "valore_c": 1.7
+    }
+   ]
+  },
+  {
+   "id": "E0268",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": 13692,
+     "valore_c": 10.93
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": 41384,
+     "valore_c": 9.88
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 69076,
+     "valore_c": 9.49
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 21769,
+     "valore_c": 8.28
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 99461,
+     "valore_c": 7.45
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 77153,
+     "valore_c": 6.6
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 194846,
+     "valore_c": 5.85
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 132538,
+     "valore_c": 5.24
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 250230,
+     "valore_c": 3.94
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 187923,
+     "valore_c": 2.95
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 300615,
+     "valore_c": 2.6
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 243307,
+     "valore_c": 1.39
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 16,
+     "valore_c": 9.58
+    }
+   ]
+  },
+  {
+   "id": "E0016",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 41000,
+     "valore_c": 8.71
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": -9000,
+     "valore_c": 6.55
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 31000,
+     "valore_c": 5.08
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 121000,
+     "valore_c": 3.32
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 186000,
+     "valore_c": 1.69
+    }
+   ]
+  },
+  {
+   "id": "E0326",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -59000,
+     "valore_c": 9.74
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 7.9
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 76000,
+     "valore_c": 5.79
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 106000,
+     "valore_c": 3.71
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.26
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 9,
+     "valore_c": 11.27
+    }
+   ]
+  },
+  {
+   "id": "E0175",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 56000,
+     "valore_c": 7.23
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 31000,
+     "valore_c": 5.57
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 4.28
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 226000,
+     "valore_c": 2.92
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 211000,
+     "valore_c": 1.39
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 9,
+     "valore_c": 9.2
+    }
+   ]
+  },
+  {
+   "id": "E0069",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": -39000,
+     "valore_c": 6.58
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 11000,
+     "valore_c": 5.78
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 61000,
+     "valore_c": 4.01
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 186000,
+     "valore_c": 3.12
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 246000,
+     "valore_c": 1.28
+    }
+   ]
+  },
+  {
+   "id": "E0280",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -9000,
+     "valore_c": 6.41
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": -29000,
+     "valore_c": 4.09
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 1000,
+     "valore_c": 1.45
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 7.94
+    }
+   ]
+  },
+  {
+   "id": "E0319",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 10230,
+     "ordine": 1,
+     "acquisito_ms": 10230,
+     "valore_c": 8.51
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 2,
+     "acquisito_ms": -20539,
+     "valore_c": 7.85
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 3,
+     "acquisito_ms": 28692,
+     "valore_c": 7.0
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 4,
+     "acquisito_ms": 32923,
+     "valore_c": 6.4
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 5,
+     "acquisito_ms": -42847,
+     "valore_c": 6.11
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 6,
+     "acquisito_ms": 41384,
+     "valore_c": 4.96
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 65615,
+     "ordine": 7,
+     "acquisito_ms": -24385,
+     "valore_c": 4.5
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 8,
+     "acquisito_ms": 34846,
+     "valore_c": 4.07
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 9,
+     "acquisito_ms": 69076,
+     "valore_c": 3.63
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 10,
+     "acquisito_ms": 3307,
+     "valore_c": 2.97
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 102538,
+     "ordine": 11,
+     "acquisito_ms": 97538,
+     "valore_c": 1.89
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 12,
+     "acquisito_ms": 111769,
+     "valore_c": 1.21
+    }
+   ]
+  },
+  {
+   "id": "E0032",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -25667,
+     "valore_c": 9.57
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": 22666,
+     "valore_c": 8.55
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 41000,
+     "valore_c": 7.65
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": -35667,
+     "valore_c": 6.18
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 62666,
+     "valore_c": 4.81
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": 66000,
+     "valore_c": 4.07
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 89333,
+     "valore_c": 2.38
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 102666,
+     "valore_c": 1.24
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 12,
+     "valore_c": 11.31
+    }
+   ]
+  },
+  {
+   "id": "E0296",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 91000,
+     "valore_c": 7.48
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 141000,
+     "valore_c": 4.34
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 1.7
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 7,
+     "valore_c": 8.16
+    }
+   ]
+  },
+  {
+   "id": "E0327",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 21000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 8.34
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 2,
+     "acquisito_ms": 36000,
+     "valore_c": 6.72
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 3,
+     "acquisito_ms": 61000,
+     "valore_c": 5.24
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 4,
+     "acquisito_ms": 41000,
+     "valore_c": 3.24
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 5,
+     "acquisito_ms": 96000,
+     "valore_c": 1.31
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 9,
+     "valore_c": 10.24
+    }
+   ]
+  },
+  {
+   "id": "E0143",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": -61308,
+     "valore_c": 9.08
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": 56384,
+     "valore_c": 8.04
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 79076,
+     "valore_c": 7.27
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 111769,
+     "valore_c": 7.11
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 139461,
+     "valore_c": 6.08
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 127153,
+     "valore_c": 5.3
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 154846,
+     "valore_c": 4.68
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 182538,
+     "valore_c": 4.13
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 210230,
+     "valore_c": 3.61
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 187923,
+     "valore_c": 3.06
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 305615,
+     "valore_c": 1.92
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 333307,
+     "valore_c": 1.56
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 16,
+     "valore_c": 8.86
+    }
+   ]
+  },
+  {
+   "id": "E0189",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 6.91
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 106000,
+     "valore_c": 5.5
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 141000,
+     "valore_c": 4.0
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 151000,
+     "valore_c": 2.97
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 261000,
+     "valore_c": 1.65
+    }
+   ]
+  },
+  {
+   "id": "E0275",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 1,
+     "acquisito_ms": 27666,
+     "valore_c": 8.04
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 2,
+     "acquisito_ms": 14333,
+     "valore_c": 7.21
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 3,
+     "acquisito_ms": 41000,
+     "valore_c": 6.18
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 4,
+     "acquisito_ms": 67666,
+     "valore_c": 5.07
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 134333,
+     "ordine": 5,
+     "acquisito_ms": 134333,
+     "valore_c": 4.09
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 6,
+     "acquisito_ms": 71000,
+     "valore_c": 3.6
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 187666,
+     "ordine": 7,
+     "acquisito_ms": 147666,
+     "valore_c": 2.13
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 214333,
+     "ordine": 8,
+     "acquisito_ms": 199333,
+     "valore_c": 1.21
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 12,
+     "valore_c": 7.85
+    }
+   ]
+  },
+  {
+   "id": "E0202",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -9000,
+     "valore_c": 7.17
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 21000,
+     "valore_c": 4.07
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 86000,
+     "valore_c": 1.48
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 8.69
+    }
+   ]
+  },
+  {
+   "id": "E0084",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 9.81
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 7.47
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 81000,
+     "valore_c": 5.59
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 146000,
+     "valore_c": 3.74
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 161000,
+     "valore_c": 1.37
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 9,
+     "valore_c": 9.78
+    }
+   ]
+  },
+  {
+   "id": "E0314",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 21000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 9.78
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 2,
+     "acquisito_ms": -49000,
+     "valore_c": 8.63
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 3,
+     "acquisito_ms": 21000,
+     "valore_c": 7.08
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 4,
+     "acquisito_ms": -9000,
+     "valore_c": 6.44
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 5,
+     "acquisito_ms": 61000,
+     "valore_c": 5.31
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 6,
+     "acquisito_ms": 106000,
+     "valore_c": 4.14
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 141000,
+     "ordine": 7,
+     "acquisito_ms": 51000,
+     "valore_c": 2.76
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 8,
+     "acquisito_ms": 161000,
+     "valore_c": 1.53
+    }
+   ]
+  },
+  {
+   "id": "E0276",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 7.76
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 91000,
+     "valore_c": 4.68
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 96000,
+     "valore_c": 1.31
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0222",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 7.58
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 31000,
+     "valore_c": 6.22
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 4.47
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 226000,
+     "valore_c": 2.82
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 301000,
+     "valore_c": 1.31
+    }
+   ]
+  },
+  {
+   "id": "E0043",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 9076,
+     "valore_c": 8.65
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": 7153,
+     "valore_c": 7.86
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 70230,
+     "valore_c": 7.05
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 53307,
+     "valore_c": 6.91
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 101384,
+     "valore_c": 5.88
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 124461,
+     "valore_c": 5.17
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 72538,
+     "valore_c": 4.83
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 180615,
+     "valore_c": 3.98
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 168692,
+     "valore_c": 3.25
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 216769,
+     "valore_c": 2.89
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 214846,
+     "valore_c": 2.22
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 262923,
+     "valore_c": 1.3
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 9.77
+    }
+   ]
+  },
+  {
+   "id": "E0009",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": 28692,
+     "valore_c": 8.91
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": -33616,
+     "valore_c": 8.34
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 84076,
+     "valore_c": 7.47
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 96769,
+     "valore_c": 7.31
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 139461,
+     "valore_c": 6.28
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 167153,
+     "valore_c": 5.74
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 179846,
+     "valore_c": 4.83
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 207538,
+     "valore_c": 4.34
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 160230,
+     "valore_c": 3.73
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 272923,
+     "valore_c": 3.12
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 305615,
+     "valore_c": 2.05
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 328307,
+     "valore_c": 1.35
+    }
+   ]
+  },
+  {
+   "id": "E0024",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 21000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 8.59
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 2,
+     "acquisito_ms": -49000,
+     "valore_c": 6.85
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 3,
+     "acquisito_ms": 56000,
+     "valore_c": 5.11
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 4,
+     "acquisito_ms": 76000,
+     "valore_c": 3.17
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 5,
+     "acquisito_ms": 96000,
+     "valore_c": 1.43
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 9,
+     "valore_c": 8.72
+    }
+   ]
+  },
+  {
+   "id": "E0130",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -75667,
+     "valore_c": 8.84
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": -12334,
+     "valore_c": 8.13
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 36000,
+     "valore_c": 6.7
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": -35667,
+     "valore_c": 5.54
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 52666,
+     "valore_c": 4.97
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": -9000,
+     "valore_c": 3.39
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 89333,
+     "valore_c": 2.37
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 17666,
+     "valore_c": 1.67
+    }
+   ]
+  },
+  {
+   "id": "E0385",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": -61308,
+     "valore_c": 8.3
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": 41384,
+     "valore_c": 7.79
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 44076,
+     "valore_c": 6.92
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 21769,
+     "valore_c": 6.47
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 49461,
+     "valore_c": 5.81
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 167153,
+     "valore_c": 4.98
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 104846,
+     "valore_c": 4.78
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 207538,
+     "valore_c": 3.95
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 250230,
+     "valore_c": 3.18
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 237923,
+     "valore_c": 2.44
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 265615,
+     "valore_c": 1.89
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 328307,
+     "valore_c": 1.68
+    }
+   ]
+  },
+  {
+   "id": "E0120",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14846,
+     "ordine": 1,
+     "acquisito_ms": 14846,
+     "valore_c": 9.7
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 2,
+     "acquisito_ms": -61308,
+     "valore_c": 9.28
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 42538,
+     "ordine": 3,
+     "acquisito_ms": -47462,
+     "valore_c": 8.47
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 4,
+     "acquisito_ms": 51384,
+     "valore_c": 7.39
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 5,
+     "acquisito_ms": -19770,
+     "valore_c": 6.58
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 6,
+     "acquisito_ms": -5924,
+     "valore_c": 6.31
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 97923,
+     "ordine": 7,
+     "acquisito_ms": 7923,
+     "valore_c": 5.17
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 8,
+     "acquisito_ms": 71769,
+     "valore_c": 4.24
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 125615,
+     "ordine": 9,
+     "acquisito_ms": 110615,
+     "valore_c": 3.79
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 10,
+     "acquisito_ms": 134461,
+     "valore_c": 3.31
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 153307,
+     "ordine": 11,
+     "acquisito_ms": 138307,
+     "valore_c": 2.38
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 12,
+     "acquisito_ms": 152153,
+     "valore_c": 1.25
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 16,
+     "valore_c": 9.38
+    }
+   ]
+  },
+  {
+   "id": "E0308",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 24076,
+     "valore_c": 10.83
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": 32153,
+     "valore_c": 10.23
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 65230,
+     "valore_c": 9.38
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 88307,
+     "valore_c": 8.33
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 101384,
+     "valore_c": 7.64
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 134461,
+     "valore_c": 6.75
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 122538,
+     "valore_c": 5.68
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 180615,
+     "valore_c": 4.94
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 203692,
+     "valore_c": 4.05
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 141769,
+     "valore_c": 3.35
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 239846,
+     "valore_c": 2.33
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 237923,
+     "valore_c": 1.55
+    }
+   ]
+  },
+  {
+   "id": "E0036",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -9000,
+     "valore_c": 7.29
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 46000,
+     "valore_c": 4.24
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 76000,
+     "valore_c": 1.21
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0208",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 86000,
+     "valore_c": 6.66
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 91000,
+     "valore_c": 3.95
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 1.76
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 7,
+     "valore_c": 7.43
+    }
+   ]
+  },
+  {
+   "id": "E0029",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 26000,
+     "valore_c": 6.2
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": -29000,
+     "valore_c": 4.2
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 1.61
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 7.24
+    }
+   ]
+  },
+  {
+   "id": "E0287",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 9.66
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 76000,
+     "valore_c": 7.68
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 81000,
+     "valore_c": 5.39
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 161000,
+     "valore_c": 3.84
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.34
+    }
+   ]
+  },
+  {
+   "id": "E0396",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 9.63
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 7.93
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 5.71
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 241000,
+     "valore_c": 3.56
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 286000,
+     "valore_c": 1.26
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 9,
+     "valore_c": 8.86
+    }
+   ]
+  },
+  {
+   "id": "E0165",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 10230,
+     "ordine": 1,
+     "acquisito_ms": -4770,
+     "valore_c": 10.02
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 2,
+     "acquisito_ms": 19461,
+     "valore_c": 9.68
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 3,
+     "acquisito_ms": 13692,
+     "valore_c": 8.6
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 4,
+     "acquisito_ms": -2077,
+     "valore_c": 7.88
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 5,
+     "acquisito_ms": -42847,
+     "valore_c": 6.84
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 6,
+     "acquisito_ms": 51384,
+     "valore_c": 6.2
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 65615,
+     "ordine": 7,
+     "acquisito_ms": 25615,
+     "valore_c": 5.58
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 8,
+     "acquisito_ms": 34846,
+     "valore_c": 4.43
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 9,
+     "acquisito_ms": 84076,
+     "valore_c": 3.91
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 10,
+     "acquisito_ms": 3307,
+     "valore_c": 2.95
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 102538,
+     "ordine": 11,
+     "acquisito_ms": 62538,
+     "valore_c": 2.11
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 12,
+     "acquisito_ms": 96769,
+     "valore_c": 1.42
+    }
+   ]
+  },
+  {
+   "id": "E0098",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -25667,
+     "valore_c": 8.01
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": -12334,
+     "valore_c": 6.94
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 36000,
+     "valore_c": 6.11
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": 54333,
+     "valore_c": 5.31
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 27666,
+     "valore_c": 4.24
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": 41000,
+     "valore_c": 3.53
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 89333,
+     "valore_c": 2.31
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 107666,
+     "valore_c": 1.74
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 12,
+     "valore_c": 10.84
+    }
+   ]
+  },
+  {
+   "id": "E0374",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 10230,
+     "ordine": 1,
+     "acquisito_ms": -29770,
+     "valore_c": 10.56
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 2,
+     "acquisito_ms": -70539,
+     "valore_c": 9.55
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 3,
+     "acquisito_ms": 28692,
+     "valore_c": 8.96
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 4,
+     "acquisito_ms": 22923,
+     "valore_c": 8.14
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 5,
+     "acquisito_ms": 47153,
+     "valore_c": 7.01
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 6,
+     "acquisito_ms": 56384,
+     "valore_c": 6.39
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 65615,
+     "ordine": 7,
+     "acquisito_ms": -24385,
+     "valore_c": 5.26
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 8,
+     "acquisito_ms": 34846,
+     "valore_c": 4.72
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 9,
+     "acquisito_ms": -5924,
+     "valore_c": 3.99
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 10,
+     "acquisito_ms": 78307,
+     "valore_c": 3.21
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 102538,
+     "ordine": 11,
+     "acquisito_ms": 102538,
+     "valore_c": 2.15
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 12,
+     "acquisito_ms": 106769,
+     "valore_c": 1.52
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 16,
+     "valore_c": 7.62
+    }
+   ]
+  },
+  {
+   "id": "E0369",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 76000,
+     "ordine": 1,
+     "acquisito_ms": -14000,
+     "valore_c": 5.91
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 2,
+     "acquisito_ms": 111000,
+     "valore_c": 3.6
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 226000,
+     "ordine": 3,
+     "acquisito_ms": 221000,
+     "valore_c": 1.59
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0062",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -9000,
+     "valore_c": 6.34
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 3.95
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 51000,
+     "valore_c": 1.35
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 7.89
+    }
+   ]
+  },
+  {
+   "id": "E0035",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14846,
+     "ordine": 1,
+     "acquisito_ms": -154,
+     "valore_c": 7.63
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 2,
+     "acquisito_ms": -61308,
+     "valore_c": 6.88
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 42538,
+     "ordine": 3,
+     "acquisito_ms": -47462,
+     "valore_c": 6.24
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 4,
+     "acquisito_ms": -33616,
+     "valore_c": 5.84
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 5,
+     "acquisito_ms": 65230,
+     "valore_c": 5.19
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 6,
+     "acquisito_ms": 44076,
+     "valore_c": 4.68
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 97923,
+     "ordine": 7,
+     "acquisito_ms": 97923,
+     "valore_c": 4.35
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 8,
+     "acquisito_ms": 111769,
+     "valore_c": 3.81
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 125615,
+     "ordine": 9,
+     "acquisito_ms": 125615,
+     "valore_c": 3.13
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 10,
+     "acquisito_ms": 134461,
+     "valore_c": 2.78
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 153307,
+     "ordine": 11,
+     "acquisito_ms": 113307,
+     "valore_c": 2.3
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 12,
+     "acquisito_ms": 167153,
+     "valore_c": 1.57
+    }
+   ]
+  },
+  {
+   "id": "E0218",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 6.76
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 181000,
+     "valore_c": 4.08
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 256000,
+     "valore_c": 1.52
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0005",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 26000,
+     "valore_c": 6.92
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 46000,
+     "valore_c": 5.56
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 76000,
+     "valore_c": 4.06
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 106000,
+     "valore_c": 2.56
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.41
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 9,
+     "valore_c": 7.84
+    }
+   ]
+  },
+  {
+   "id": "E0401",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 10230,
+     "ordine": 1,
+     "acquisito_ms": 10230,
+     "valore_c": 8.84
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 2,
+     "acquisito_ms": 14461,
+     "valore_c": 8.09
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 3,
+     "acquisito_ms": 23692,
+     "valore_c": 7.73
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 4,
+     "acquisito_ms": 37923,
+     "valore_c": 7.16
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 5,
+     "acquisito_ms": 7153,
+     "valore_c": 6.25
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 6,
+     "acquisito_ms": 56384,
+     "valore_c": 5.73
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 65615,
+     "ordine": 7,
+     "acquisito_ms": -24385,
+     "valore_c": 5.15
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 8,
+     "acquisito_ms": 74846,
+     "valore_c": 3.92
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 9,
+     "acquisito_ms": 79076,
+     "valore_c": 3.75
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 10,
+     "acquisito_ms": 78307,
+     "valore_c": 2.95
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 102538,
+     "ordine": 11,
+     "acquisito_ms": 12538,
+     "valore_c": 2.35
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 12,
+     "acquisito_ms": 71769,
+     "valore_c": 1.26
+    }
+   ]
+  },
+  {
+   "id": "E0031",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": -39000,
+     "valore_c": 7.41
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 11000,
+     "valore_c": 5.81
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 111000,
+     "valore_c": 4.67
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 201000,
+     "valore_c": 3.12
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 236000,
+     "valore_c": 1.54
+    }
+   ]
+  },
+  {
+   "id": "E0004",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 1,
+     "acquisito_ms": 12666,
+     "valore_c": 7.46
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 2,
+     "acquisito_ms": 39333,
+     "valore_c": 6.81
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 3,
+     "acquisito_ms": 66000,
+     "valore_c": 5.6
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 4,
+     "acquisito_ms": 102666,
+     "valore_c": 5.12
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 134333,
+     "ordine": 5,
+     "acquisito_ms": 44333,
+     "valore_c": 3.95
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 6,
+     "acquisito_ms": 71000,
+     "valore_c": 3.22
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 187666,
+     "ordine": 7,
+     "acquisito_ms": 172666,
+     "valore_c": 2.65
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 214333,
+     "ordine": 8,
+     "acquisito_ms": 209333,
+     "valore_c": 1.39
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 12,
+     "valore_c": 11.39
+    }
+   ]
+  },
+  {
+   "id": "E0345",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 10230,
+     "ordine": 1,
+     "acquisito_ms": 10230,
+     "valore_c": 10.4
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 2,
+     "acquisito_ms": -70539,
+     "valore_c": 9.9
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 3,
+     "acquisito_ms": 23692,
+     "valore_c": 9.02
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 4,
+     "acquisito_ms": 37923,
+     "valore_c": 8.18
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 5,
+     "acquisito_ms": -42847,
+     "valore_c": 7.33
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 6,
+     "acquisito_ms": 41384,
+     "valore_c": 6.51
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 65615,
+     "ordine": 7,
+     "acquisito_ms": -24385,
+     "valore_c": 5.75
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 8,
+     "acquisito_ms": 74846,
+     "valore_c": 4.81
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 9,
+     "acquisito_ms": 44076,
+     "valore_c": 3.92
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 10,
+     "acquisito_ms": 3307,
+     "valore_c": 3.34
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 102538,
+     "ordine": 11,
+     "acquisito_ms": 87538,
+     "valore_c": 2.08
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 12,
+     "acquisito_ms": 21769,
+     "valore_c": 1.53
+    }
+   ]
+  },
+  {
+   "id": "E0045",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 26000,
+     "valore_c": 6.53
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 21000,
+     "valore_c": 4.27
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 1.42
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0227",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 86000,
+     "valore_c": 7.48
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 91000,
+     "valore_c": 4.61
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 256000,
+     "valore_c": 1.47
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 7,
+     "valore_c": 10.31
+    }
+   ]
+  },
+  {
+   "id": "E0092",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 16000,
+     "valore_c": 9.6
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": -29000,
+     "valore_c": 7.29
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 1000,
+     "valore_c": 5.78
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 116000,
+     "valore_c": 3.57
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 151000,
+     "valore_c": 1.54
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 9,
+     "valore_c": 8.87
+    }
+   ]
+  },
+  {
+   "id": "E0378",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 7.56
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 181000,
+     "valore_c": 4.46
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 256000,
+     "valore_c": 1.69
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0010",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": -29000,
+     "valore_c": 6.7
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 116000,
+     "valore_c": 4.3
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 141000,
+     "valore_c": 1.37
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0390",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": 23692,
+     "valore_c": 9.46
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": 41384,
+     "valore_c": 9.01
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 79076,
+     "valore_c": 8.07
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 96769,
+     "valore_c": 7.42
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 134461,
+     "valore_c": 6.98
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 167153,
+     "valore_c": 6.12
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 194846,
+     "valore_c": 5.49
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 132538,
+     "valore_c": 4.61
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 160230,
+     "valore_c": 3.86
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 237923,
+     "valore_c": 3.0
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 305615,
+     "valore_c": 2.34
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 318307,
+     "valore_c": 1.61
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 16,
+     "valore_c": 9.55
+    }
+   ]
+  },
+  {
+   "id": "E0395",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -667,
+     "valore_c": 10.55
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": 12666,
+     "valore_c": 9.02
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 36000,
+     "valore_c": 7.83
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": 39333,
+     "valore_c": 6.35
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 52666,
+     "valore_c": 5.1
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": -9000,
+     "valore_c": 4.05
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 54333,
+     "valore_c": 2.67
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 92666,
+     "valore_c": 1.38
+    }
+   ]
+  },
+  {
+   "id": "E0134",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 1,
+     "acquisito_ms": -70539,
+     "valore_c": 10.84
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 2,
+     "acquisito_ms": -2077,
+     "valore_c": 9.95
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 3,
+     "acquisito_ms": -33616,
+     "valore_c": 9.4
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 4,
+     "acquisito_ms": 34846,
+     "valore_c": 8.19
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 5,
+     "acquisito_ms": 93307,
+     "valore_c": 7.61
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 6,
+     "acquisito_ms": 21769,
+     "valore_c": 6.8
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 130230,
+     "ordine": 7,
+     "acquisito_ms": 40230,
+     "valore_c": 5.65
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 148692,
+     "ordine": 8,
+     "acquisito_ms": 143692,
+     "valore_c": 4.82
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 9,
+     "acquisito_ms": 152153,
+     "valore_c": 3.85
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 10,
+     "acquisito_ms": 170615,
+     "valore_c": 3.12
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 204076,
+     "ordine": 11,
+     "acquisito_ms": 164076,
+     "valore_c": 2.27
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 12,
+     "acquisito_ms": 182538,
+     "valore_c": 1.25
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 16,
+     "valore_c": 9.59
+    }
+   ]
+  },
+  {
+   "id": "E0315",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 7.36
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 66000,
+     "valore_c": 5.58
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 31000,
+     "valore_c": 4.52
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 156000,
+     "valore_c": 3.14
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 186000,
+     "valore_c": 1.48
+    }
+   ]
+  },
+  {
+   "id": "E0298",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14846,
+     "ordine": 1,
+     "acquisito_ms": 9846,
+     "valore_c": 7.92
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 2,
+     "acquisito_ms": -61308,
+     "valore_c": 7.11
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 42538,
+     "ordine": 3,
+     "acquisito_ms": 2538,
+     "valore_c": 6.8
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 4,
+     "acquisito_ms": -33616,
+     "valore_c": 6.04
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 5,
+     "acquisito_ms": 70230,
+     "valore_c": 5.28
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 6,
+     "acquisito_ms": 84076,
+     "valore_c": 4.71
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 97923,
+     "ordine": 7,
+     "acquisito_ms": 7923,
+     "valore_c": 4.41
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 8,
+     "acquisito_ms": 21769,
+     "valore_c": 3.58
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 125615,
+     "ordine": 9,
+     "acquisito_ms": 120615,
+     "valore_c": 2.98
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 10,
+     "acquisito_ms": 139461,
+     "valore_c": 2.39
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 153307,
+     "ordine": 11,
+     "acquisito_ms": 148307,
+     "valore_c": 1.95
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 12,
+     "acquisito_ms": 162153,
+     "valore_c": 1.66
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 16,
+     "valore_c": 11.56
+    }
+   ]
+  },
+  {
+   "id": "E0173",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -59000,
+     "valore_c": 9.71
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 21000,
+     "valore_c": 7.68
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 1000,
+     "valore_c": 5.65
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 106000,
+     "valore_c": 3.35
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.44
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 9,
+     "valore_c": 9.08
+    }
+   ]
+  },
+  {
+   "id": "E0021",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 61000,
+     "valore_c": 8.58
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 106000,
+     "valore_c": 6.8
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 5.09
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 201000,
+     "valore_c": 3.54
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 211000,
+     "valore_c": 1.7
+    }
+   ]
+  },
+  {
+   "id": "E0192",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": -65924,
+     "valore_c": 8.74
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": -42847,
+     "valore_c": 8.07
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 65230,
+     "valore_c": 7.68
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 3307,
+     "valore_c": 6.96
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 76384,
+     "valore_c": 5.9
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 99461,
+     "valore_c": 5.54
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 162538,
+     "valore_c": 4.65
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 95615,
+     "valore_c": 4.08
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 203692,
+     "valore_c": 3.66
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 141769,
+     "valore_c": 2.9
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 239846,
+     "valore_c": 2.23
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 277923,
+     "valore_c": 1.46
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 10.48
+    }
+   ]
+  },
+  {
+   "id": "E0123",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -667,
+     "valore_c": 10.09
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": 22666,
+     "valore_c": 8.6
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 26000,
+     "valore_c": 7.57
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": -35667,
+     "valore_c": 6.12
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 62666,
+     "valore_c": 4.87
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": 66000,
+     "valore_c": 3.99
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 4333,
+     "valore_c": 2.5
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 67666,
+     "valore_c": 1.67
+    }
+   ]
+  },
+  {
+   "id": "E0302",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 28692,
+     "ordine": 1,
+     "acquisito_ms": 23692,
+     "valore_c": 9.01
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 2,
+     "acquisito_ms": 56384,
+     "valore_c": 8.11
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 84076,
+     "ordine": 3,
+     "acquisito_ms": 69076,
+     "valore_c": 7.23
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 4,
+     "acquisito_ms": 71769,
+     "valore_c": 7.0
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 5,
+     "acquisito_ms": 139461,
+     "valore_c": 6.33
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 6,
+     "acquisito_ms": 152153,
+     "valore_c": 5.4
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 194846,
+     "ordine": 7,
+     "acquisito_ms": 154846,
+     "valore_c": 4.6
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 8,
+     "acquisito_ms": 222538,
+     "valore_c": 4.0
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 250230,
+     "ordine": 9,
+     "acquisito_ms": 235230,
+     "valore_c": 3.67
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 10,
+     "acquisito_ms": 187923,
+     "valore_c": 3.02
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 305615,
+     "ordine": 11,
+     "acquisito_ms": 300615,
+     "valore_c": 1.98
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 333307,
+     "ordine": 12,
+     "acquisito_ms": 333307,
+     "valore_c": 1.56
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 16,
+     "valore_c": 10.24
+    }
+   ]
+  },
+  {
+   "id": "E0399",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 7.28
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 6.1
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 76000,
+     "valore_c": 4.52
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 31000,
+     "valore_c": 2.99
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.77
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 180000,
+     "ordine": 9,
+     "valore_c": 8.23
+    }
+   ]
+  },
+  {
+   "id": "E0076",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 7.38
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 5.97
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 1000,
+     "valore_c": 4.68
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 116000,
+     "valore_c": 3.04
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 61000,
+     "valore_c": 1.24
+    }
+   ]
+  },
+  {
+   "id": "E0411",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": -44000,
+     "valore_c": 7.57
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 51000,
+     "valore_c": 4.79
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 96000,
+     "valore_c": 1.23
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0372",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 6.91
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 96000,
+     "valore_c": 5.92
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 61000,
+     "valore_c": 4.51
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 196000,
+     "valore_c": 3.11
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 161000,
+     "valore_c": 1.43
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 9,
+     "valore_c": 10.38
+    }
+   ]
+  },
+  {
+   "id": "E0240",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 6.46
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 4.1
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 1.8
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0025",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 76000,
+     "ordine": 1,
+     "acquisito_ms": 61000,
+     "valore_c": 7.86
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 2,
+     "acquisito_ms": 111000,
+     "valore_c": 4.54
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 226000,
+     "ordine": 3,
+     "acquisito_ms": 186000,
+     "valore_c": 1.44
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0274",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": -29000,
+     "valore_c": 7.91
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 116000,
+     "valore_c": 6.3
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 4.6
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 226000,
+     "valore_c": 3.16
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 261000,
+     "valore_c": 1.63
+    }
+   ]
+  },
+  {
+   "id": "E0190",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 34333,
+     "ordine": 1,
+     "acquisito_ms": 29333,
+     "valore_c": 9.74
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 2,
+     "acquisito_ms": 52666,
+     "valore_c": 8.49
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 3,
+     "acquisito_ms": 96000,
+     "valore_c": 7.41
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 134333,
+     "ordine": 4,
+     "acquisito_ms": 134333,
+     "valore_c": 6.25
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 167666,
+     "ordine": 5,
+     "acquisito_ms": 127666,
+     "valore_c": 5.16
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 6,
+     "acquisito_ms": 201000,
+     "valore_c": 3.69
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 234333,
+     "ordine": 7,
+     "acquisito_ms": 234333,
+     "valore_c": 2.47
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 267666,
+     "ordine": 8,
+     "acquisito_ms": 262666,
+     "valore_c": 1.28
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 12,
+     "valore_c": 8.57
+    }
+   ]
+  },
+  {
+   "id": "E0203",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 76000,
+     "valore_c": 7.11
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 166000,
+     "valore_c": 4.55
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 266000,
+     "valore_c": 1.55
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0051",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 19461,
+     "ordine": 1,
+     "acquisito_ms": 4461,
+     "valore_c": 8.81
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 37923,
+     "ordine": 2,
+     "acquisito_ms": -2077,
+     "valore_c": 7.97
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 56384,
+     "ordine": 3,
+     "acquisito_ms": -33616,
+     "valore_c": 7.43
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 74846,
+     "ordine": 4,
+     "acquisito_ms": 74846,
+     "valore_c": 6.84
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 5,
+     "acquisito_ms": 78307,
+     "valore_c": 5.98
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 111769,
+     "ordine": 6,
+     "acquisito_ms": 21769,
+     "valore_c": 5.39
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 130230,
+     "ordine": 7,
+     "acquisito_ms": 90230,
+     "valore_c": 4.52
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 148692,
+     "ordine": 8,
+     "acquisito_ms": 148692,
+     "valore_c": 3.95
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 167153,
+     "ordine": 9,
+     "acquisito_ms": 162153,
+     "valore_c": 3.24
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 10,
+     "acquisito_ms": 185615,
+     "valore_c": 2.62
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 204076,
+     "ordine": 11,
+     "acquisito_ms": 114076,
+     "valore_c": 2.24
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 222538,
+     "ordine": 12,
+     "acquisito_ms": 222538,
+     "valore_c": 1.21
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 16,
+     "valore_c": 10.64
+    }
+   ]
+  },
+  {
+   "id": "E0046",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 6000,
+     "valore_c": 6.27
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 76000,
+     "valore_c": 4.03
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 136000,
+     "valore_c": 1.64
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0333",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": -39000,
+     "valore_c": 7.68
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 101000,
+     "valore_c": 6.55
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 146000,
+     "valore_c": 4.44
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 186000,
+     "valore_c": 2.81
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 246000,
+     "valore_c": 1.39
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 9,
+     "valore_c": 10.64
+    }
+   ]
+  },
+  {
+   "id": "E0323",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 19076,
+     "valore_c": 11.0
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": 32153,
+     "valore_c": 10.21
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 65230,
+     "valore_c": 9.37
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 88307,
+     "valore_c": 8.59
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 116384,
+     "valore_c": 7.68
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 124461,
+     "valore_c": 6.72
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 122538,
+     "valore_c": 5.83
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 145615,
+     "valore_c": 5.28
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 118692,
+     "valore_c": 3.97
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 226769,
+     "valore_c": 3.05
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 239846,
+     "valore_c": 2.21
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 277923,
+     "valore_c": 1.24
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 11.17
+    }
+   ]
+  },
+  {
+   "id": "E0281",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": -49000,
+     "valore_c": 9.19
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 7.91
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 81000,
+     "valore_c": 6.98
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 146000,
+     "valore_c": 6.04
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 161000,
+     "valore_c": 4.77
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 6,
+     "acquisito_ms": 201000,
+     "valore_c": 3.82
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 281000,
+     "ordine": 7,
+     "acquisito_ms": 281000,
+     "valore_c": 2.74
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 321000,
+     "ordine": 8,
+     "acquisito_ms": 231000,
+     "valore_c": 1.79
+    }
+   ]
+  },
+  {
+   "id": "E0050",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 7.07
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 181000,
+     "valore_c": 4.02
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 271000,
+     "valore_c": 1.47
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 7,
+     "valore_c": 11.49
+    }
+   ]
+  },
+  {
+   "id": "E0011",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 76000,
+     "ordine": 1,
+     "acquisito_ms": 76000,
+     "valore_c": 6.14
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 3.82
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 226000,
+     "ordine": 3,
+     "acquisito_ms": 221000,
+     "valore_c": 1.44
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0277",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 76000,
+     "ordine": 1,
+     "acquisito_ms": 76000,
+     "valore_c": 6.24
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 2,
+     "acquisito_ms": 151000,
+     "valore_c": 3.68
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 226000,
+     "ordine": 3,
+     "acquisito_ms": 226000,
+     "valore_c": 1.77
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 7,
+     "valore_c": 9.91
+    }
+   ]
+  },
+  {
+   "id": "E0329",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": -59000,
+     "valore_c": 7.98
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 6.38
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 4.83
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 4,
+     "acquisito_ms": 106000,
+     "valore_c": 2.97
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 5,
+     "acquisito_ms": 111000,
+     "valore_c": 1.75
+    }
+   ]
+  },
+  {
+   "id": "E0404",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 7.03
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 6.12
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 31000,
+     "valore_c": 4.41
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 156000,
+     "valore_c": 3.04
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 201000,
+     "valore_c": 1.5
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 9,
+     "valore_c": 9.59
+    }
+   ]
+  },
+  {
+   "id": "E0133",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 24076,
+     "valore_c": 9.3
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": 42153,
+     "valore_c": 8.93
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 30230,
+     "valore_c": 7.88
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 53307,
+     "valore_c": 7.3
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 26384,
+     "valore_c": 6.39
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 139461,
+     "valore_c": 5.76
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 147538,
+     "valore_c": 4.98
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 145615,
+     "valore_c": 4.56
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 193692,
+     "valore_c": 3.58
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 231769,
+     "valore_c": 3.23
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 249846,
+     "valore_c": 2.4
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 237923,
+     "valore_c": 1.25
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 10.99
+    }
+   ]
+  },
+  {
+   "id": "E0114",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 19076,
+     "valore_c": 8.12
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": -42847,
+     "valore_c": 7.09
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 30230,
+     "valore_c": 6.52
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 78307,
+     "valore_c": 6.48
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 76384,
+     "valore_c": 5.75
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 124461,
+     "valore_c": 5.16
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 147538,
+     "valore_c": 4.23
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 95615,
+     "valore_c": 3.72
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 168692,
+     "valore_c": 3.36
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 231769,
+     "valore_c": 2.97
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 239846,
+     "valore_c": 2.36
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 262923,
+     "valore_c": 1.42
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 8.36
+    }
+   ]
+  },
+  {
+   "id": "E0412",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 8.64
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 1000,
+     "valore_c": 4.95
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 96000,
+     "valore_c": 1.61
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0212",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 8.01
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 51000,
+     "valore_c": 4.79
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 46000,
+     "valore_c": 1.38
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0166",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 6.03
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 46000,
+     "valore_c": 3.84
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 76000,
+     "valore_c": 1.25
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0310",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 241000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 61000,
+     "valore_c": 5.96
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 106000,
+     "valore_c": 3.86
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 121000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 166000,
+     "valore_c": 1.46
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 240000,
+     "ordine": 7,
+     "valore_c": 9.88
+    }
+   ]
+  },
+  {
+   "id": "E0386",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 31000,
+     "valore_c": 6.34
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 21000,
+     "valore_c": 3.8
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 86000,
+     "valore_c": 1.67
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "display",
+     "t_ms": 120000,
+     "ordine": 7,
+     "valore_c": 10.49
+    }
+   ]
+  },
+  {
+   "id": "E0152",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 7.97
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 81000,
+     "valore_c": 7.33
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 9,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 106000,
+     "valore_c": 6.46
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 161000,
+     "valore_c": 5.52
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 161000,
+     "valore_c": 4.59
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 6,
+     "acquisito_ms": 241000,
+     "valore_c": 3.21
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 281000,
+     "ordine": 7,
+     "acquisito_ms": 266000,
+     "valore_c": 2.36
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 321000,
+     "ordine": 8,
+     "acquisito_ms": 306000,
+     "valore_c": 1.43
+    }
+   ]
+  },
+  {
+   "id": "E0365",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": 51000,
+     "valore_c": 9.48
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 11000,
+     "valore_c": 7.74
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 136000,
+     "valore_c": 5.62
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 111000,
+     "valore_c": 3.64
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 236000,
+     "valore_c": 1.79
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 9,
+     "valore_c": 8.97
+    }
+   ]
+  },
+  {
+   "id": "E0074",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 24076,
+     "ordine": 1,
+     "acquisito_ms": 24076,
+     "valore_c": 8.75
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 47153,
+     "ordine": 2,
+     "acquisito_ms": 42153,
+     "valore_c": 8.31
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 70230,
+     "ordine": 3,
+     "acquisito_ms": 70230,
+     "valore_c": 7.92
+    },
+    {
+     "id": "R0014",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 13,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 93307,
+     "ordine": 4,
+     "acquisito_ms": 78307,
+     "valore_c": 6.9
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 116384,
+     "ordine": 5,
+     "acquisito_ms": 76384,
+     "valore_c": 6.28
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 139461,
+     "ordine": 6,
+     "acquisito_ms": 134461,
+     "valore_c": 5.46
+    },
+    {
+     "id": "R0015",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 14,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 162538,
+     "ordine": 7,
+     "acquisito_ms": 72538,
+     "valore_c": 4.81
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 185615,
+     "ordine": 8,
+     "acquisito_ms": 180615,
+     "valore_c": 4.37
+    },
+    {
+     "id": "R0010",
+     "tipo": "lettura_aria",
+     "t_ms": 208692,
+     "ordine": 9,
+     "acquisito_ms": 193692,
+     "valore_c": 3.81
+    },
+    {
+     "id": "R0016",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 15,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0011",
+     "tipo": "lettura_aria",
+     "t_ms": 231769,
+     "ordine": 10,
+     "acquisito_ms": 231769,
+     "valore_c": 3.07
+    },
+    {
+     "id": "R0012",
+     "tipo": "lettura_aria",
+     "t_ms": 254846,
+     "ordine": 11,
+     "acquisito_ms": 164846,
+     "valore_c": 1.89
+    },
+    {
+     "id": "R0013",
+     "tipo": "lettura_aria",
+     "t_ms": 277923,
+     "ordine": 12,
+     "acquisito_ms": 277923,
+     "valore_c": 1.32
+    },
+    {
+     "id": "R0017",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 16,
+     "valore_c": 8.95
+    }
+   ]
+  },
+  {
+   "id": "E0232",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 1000,
+     "valore_c": 6.63
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 166000,
+     "valore_c": 3.8
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 256000,
+     "valore_c": 1.33
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0226",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 7.4
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 31000,
+     "valore_c": 6.08
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 181000,
+     "valore_c": 4.47
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 151000,
+     "valore_c": 3.26
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 301000,
+     "valore_c": 1.66
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 9,
+     "valore_c": 8.23
+    }
+   ]
+  },
+  {
+   "id": "E0119",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 8.27
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 31000,
+     "valore_c": 6.75
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 176000,
+     "valore_c": 4.9
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 241000,
+     "valore_c": 3.33
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 211000,
+     "valore_c": 1.3
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 9,
+     "valore_c": 8.15
+    }
+   ]
+  },
+  {
+   "id": "E0377",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 181000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 46000,
+     "ordine": 1,
+     "acquisito_ms": 6000,
+     "valore_c": 7.55
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 46000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 2,
+     "acquisito_ms": 86000,
+     "valore_c": 4.7
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 136000,
+     "ordine": 3,
+     "acquisito_ms": 131000,
+     "valore_c": 1.66
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 136000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0126",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 14333,
+     "ordine": 1,
+     "acquisito_ms": -667,
+     "valore_c": 10.51
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 27666,
+     "ordine": 2,
+     "acquisito_ms": 27666,
+     "valore_c": 9.31
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 3,
+     "acquisito_ms": 41000,
+     "valore_c": 8.24
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 54333,
+     "ordine": 4,
+     "acquisito_ms": 49333,
+     "valore_c": 6.76
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 5,
+     "acquisito_ms": 62666,
+     "valore_c": 5.11
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 6,
+     "acquisito_ms": 81000,
+     "valore_c": 3.96
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 94333,
+     "ordine": 7,
+     "acquisito_ms": 79333,
+     "valore_c": 2.76
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 107666,
+     "ordine": 8,
+     "acquisito_ms": 17666,
+     "valore_c": 1.25
+    }
+   ]
+  },
+  {
+   "id": "E0124",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 51000,
+     "valore_c": 7.57
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 141000,
+     "valore_c": 4.5
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 231000,
+     "valore_c": 1.79
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0157",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 1,
+     "acquisito_ms": 86000,
+     "valore_c": 7.92
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 4,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 2,
+     "acquisito_ms": 176000,
+     "valore_c": 4.99
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 271000,
+     "ordine": 3,
+     "acquisito_ms": 271000,
+     "valore_c": 1.78
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0019",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 41000,
+     "ordine": 1,
+     "acquisito_ms": 41000,
+     "valore_c": 9.67
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 81000,
+     "ordine": 2,
+     "acquisito_ms": 41000,
+     "valore_c": 8.43
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 3,
+     "acquisito_ms": 121000,
+     "valore_c": 7.17
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 161000,
+     "ordine": 4,
+     "acquisito_ms": 71000,
+     "valore_c": 6.23
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 10,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 5,
+     "acquisito_ms": 186000,
+     "valore_c": 4.78
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 6,
+     "acquisito_ms": 151000,
+     "valore_c": 3.69
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 281000,
+     "ordine": 7,
+     "acquisito_ms": 241000,
+     "valore_c": 2.43
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 321000,
+     "ordine": 8,
+     "acquisito_ms": 316000,
+     "valore_c": 1.31
+    },
+    {
+     "id": "R0013",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 12,
+     "valore_c": 10.27
+    }
+   ]
+  },
+  {
+   "id": "E0020",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 121000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 31000,
+     "ordine": 1,
+     "acquisito_ms": 26000,
+     "valore_c": 8.43
+    },
+    {
+     "id": "R0005",
+     "tipo": "stato_monitor",
+     "t_ms": 31000,
+     "ordine": 4,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 2,
+     "acquisito_ms": 56000,
+     "valore_c": 5.01
+    },
+    {
+     "id": "R0006",
+     "tipo": "stato_monitor",
+     "t_ms": 61000,
+     "ordine": 5,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 91000,
+     "ordine": 3,
+     "acquisito_ms": 91000,
+     "valore_c": 1.26
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "compatibile"
+    }
+   ]
+  },
+  {
+   "id": "E0309",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 361000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 61000,
+     "ordine": 1,
+     "acquisito_ms": 21000,
+     "valore_c": 9.49
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 91000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 121000,
+     "ordine": 2,
+     "acquisito_ms": 116000,
+     "valore_c": 7.49
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 181000,
+     "ordine": 3,
+     "acquisito_ms": 166000,
+     "valore_c": 5.9
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 181000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 241000,
+     "ordine": 4,
+     "acquisito_ms": 151000,
+     "valore_c": 3.47
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 271000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 301000,
+     "ordine": 5,
+     "acquisito_ms": 211000,
+     "valore_c": 1.26
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 360000,
+     "ordine": 9,
+     "valore_c": 9.32
+    }
+   ]
+  },
+  {
+   "id": "E0094",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 51000,
+     "ordine": 1,
+     "acquisito_ms": 46000,
+     "valore_c": 8.96
+    },
+    {
+     "id": "R0007",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 6,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 2,
+     "acquisito_ms": 61000,
+     "valore_c": 7.19
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 151000,
+     "ordine": 3,
+     "acquisito_ms": 136000,
+     "valore_c": 5.49
+    },
+    {
+     "id": "R0008",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 7,
+     "stato": "non_compatibile"
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 4,
+     "acquisito_ms": 161000,
+     "valore_c": 3.29
+    },
+    {
+     "id": "R0009",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 8,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 251000,
+     "ordine": 5,
+     "acquisito_ms": 246000,
+     "valore_c": 1.63
+    },
+    {
+     "id": "R0010",
+     "tipo": "display",
+     "t_ms": 300000,
+     "ordine": 9,
+     "valore_c": 8.0
+    }
+   ]
+  },
+  {
+   "id": "E0354",
+   "origine_dati": "didattico_sintetico",
+   "finestra": {
+    "inizio_ms": 0,
+    "fine_ms": 301000
+   },
+   "record": [
+    {
+     "id": "R0001",
+     "tipo": "isolamento",
+     "t_ms": 1000,
+     "ordine": 0
+    },
+    {
+     "id": "R0002",
+     "tipo": "lettura_aria",
+     "t_ms": 34333,
+     "ordine": 1,
+     "acquisito_ms": -55667,
+     "valore_c": 8.5
+    },
+    {
+     "id": "R0003",
+     "tipo": "lettura_aria",
+     "t_ms": 67666,
+     "ordine": 2,
+     "acquisito_ms": 67666,
+     "valore_c": 7.44
+    },
+    {
+     "id": "R0010",
+     "tipo": "stato_monitor",
+     "t_ms": 76000,
+     "ordine": 9,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0004",
+     "tipo": "lettura_aria",
+     "t_ms": 101000,
+     "ordine": 3,
+     "acquisito_ms": 101000,
+     "valore_c": 6.25
+    },
+    {
+     "id": "R0005",
+     "tipo": "lettura_aria",
+     "t_ms": 134333,
+     "ordine": 4,
+     "acquisito_ms": 44333,
+     "valore_c": 5.4
+    },
+    {
+     "id": "R0011",
+     "tipo": "stato_monitor",
+     "t_ms": 151000,
+     "ordine": 10,
+     "stato": "non_disponibile"
+    },
+    {
+     "id": "R0006",
+     "tipo": "lettura_aria",
+     "t_ms": 167666,
+     "ordine": 5,
+     "acquisito_ms": 127666,
+     "valore_c": 4.6
+    },
+    {
+     "id": "R0007",
+     "tipo": "lettura_aria",
+     "t_ms": 201000,
+     "ordine": 6,
+     "acquisito_ms": 111000,
+     "valore_c": 3.73
+    },
+    {
+     "id": "R0012",
+     "tipo": "stato_monitor",
+     "t_ms": 226000,
+     "ordine": 11,
+     "stato": "compatibile"
+    },
+    {
+     "id": "R0008",
+     "tipo": "lettura_aria",
+     "t_ms": 234333,
+     "ordine": 7,
+     "acquisito_ms": 219333,
+     "valore_c": 2.27
+    },
+    {
+     "id": "R0009",
+     "tipo": "lettura_aria",
+     "t_ms": 267666,
+     "ordine": 8,
+     "acquisito_ms": 177666,
+     "valore_c": 1.49
+    }
+   ]
+  }
+ ]
+}
