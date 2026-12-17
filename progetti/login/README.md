@@ -16,8 +16,6 @@ python3 -m unittest discover -s test
 | --- | --- |
 | `dati/sviluppo.json` | gli episodi con cui sviluppare e provare le regole |
 | `dati/confronto.json` | episodi nuovi, stessa forma, per misurare le regole una volta fissate |
-| `riferimenti/sviluppo.json` | l'esito corretto degli episodi di sviluppo |
-| `riferimenti/confronto.json` | l'esito corretto degli episodi di confronto |
 | `analizza.py` | il programma iniziale: legge, controlla il formato e chiama `analizza()` |
 | `test/test_input.py` | due test: il file si legge e rispetta il formato |
 
@@ -73,24 +71,11 @@ Il tempo è in millisecondi: 1000 = un secondo. Gli identificativi (`origine_id`
 `account_id`, `sessione_id`, `host_id`, `mittente_id`, ...) sono **pseudonimi
 stabili dentro il caso**: lo stesso valore indica lo stesso soggetto.
 
-### I file di riferimento
+### Riferimenti
 
-I file in `riferimenti/` hanno la stessa forma dei dati, con una differenza:
-`episodi` è un **oggetto** con chiave l'id dell'episodio, non una lista.
-
-```json
-{
-  "versione_schema": 1,
-  "progetto": "login",
-  "episodi": {
-    "E0001": { "..." : "..." }
-  }
-}
-```
-
-Dicono l'esito corretto di ogni caso. **Non sono un input delle regole**: il
-programma deve decidere leggendo solo `dati/*.json`. Servono dopo, per contare
-quanti esiti sono giusti e quanti restano incerti.
+Per questo progetto non ci sono file di riferimento: la politica da riprodurre è
+la baseline descritta qui sotto, e il confronto si fa fra le due politiche sugli
+stessi tentativi. Non c'è un esito esterno con cui confrontare i risultati.
 
 ## I dati di questo progetto
 
